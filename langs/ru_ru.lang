@@ -53,6 +53,8 @@ r!popup.unlinkingDesc=Данное действие отвяжет {0} от {1} 
 r!popup.accountUnlink.1=Вы действительно хотите отключить аккаунт от {0}?
 popup.accountUnlink.2=Вы сможете переподключить его позже.
 wip=В разработке...
+time.last_used=Последний раз использовано: {0}.
+time.never=никогда
 
 ################
 # Sign In Flow #

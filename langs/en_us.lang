@@ -53,6 +53,8 @@ r!popup.unlinkingDesc=This will unlink {0} from {1} on {2}, nuking all active li
 r!popup.accountUnlink.1=Do you really want to unlink your {0} account?
 popup.accountUnlink.2=You will be able to re-connect it later.
 wip=Work in progress...
+time.last_used=Last used: {0}.
+time.never=Never
 
 ################
 # Sign In Flow #
