@@ -52,8 +52,8 @@ r!popup.unlinkingDesc=Tas atsaistīs {0} no {1} uz {2}, iznīcinot visas aktīv�
 r!popup.accountUnlink.1=Vai tiešām vēlaties atvienot savu {0} kontu?
 popup.accountUnlink.2=To varēsiet atkal pieslēgt vēlāk.
 wip=Darbs procesā...
-time.last_used=Last used: {0}.
-time.never=Never
+time.last_used=Pēdējoreiz izmantots: {0}.
+time.never=Nekad
 
 ################
 # Sign In Flow #
